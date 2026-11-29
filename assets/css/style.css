@@ -205,6 +205,10 @@ input[aria-invalid="true"], textarea[aria-invalid="true"] { border-color: #E5484
     margin-top: 0.5rem;
     margin-bottom: 1.5rem;
   }
+  .pkg-body > details {
+    order: 4;
+    width: 100%;
+  }
   .pkg-body > .price {
     order: 5;
   }
