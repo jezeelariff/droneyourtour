@@ -132,3 +132,17 @@ document.querySelectorAll(".pkg-select").forEach(link => {
     }
   });
 });
+
+// Show poster image on laptop and desktop screens only
+const introVideo = document.querySelector(".intro-fig video");
+if (introVideo) {
+  const updateIntroPoster = () => {
+    if (window.innerWidth > 900) {
+      introVideo.setAttribute("poster", "assets/images/diyaluma.jpg");
+    } else {
+      introVideo.removeAttribute("poster");
+    }
+  };
+  updateIntroPoster();
+  window.addEventListener("resize", updateIntroPoster);
+}
