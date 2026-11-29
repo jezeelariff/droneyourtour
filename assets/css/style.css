@@ -96,6 +96,17 @@ p { margin: 0 0 1rem; max-width: 66ch; }
   border-radius: 4px;
   display: block;
 }
+.intro-fig .intro-mobile-video {
+  display: none;
+}
+@media (max-width: 900px) {
+  .intro-fig .intro-desktop-img {
+    display: none;
+  }
+  .intro-fig .intro-mobile-video {
+    display: block;
+  }
+}
 /* Packages */
 .packages { background: var(--soft); padding-block: clamp(4rem, 8vw, 7rem); }
 .section-head { margin-bottom: 3rem; }
